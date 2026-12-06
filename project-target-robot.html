@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous Target-Detection Robot | Lachlan Ladd</title>
+  <meta name="description" content="MEC 1910 Autonomous Target-Detection Robot case study with SolidWorks drawings, MATLAB radar mapping, Arduino wiring, and test metrics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">LL</div>
+        <div>
+          <span class="brand-name">Lachlan Ladd</span>
+          <span class="brand-sub">MECH. ENGINEERING • MSOE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Resume (PDF)</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="demos.html">Video Demos</a>
+      <a href="experience.html">Experience &amp; Education</a>
+      <a href="skills.html">Skills &amp; Coursework</a>
+      <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="projects.html">Projects</a>
+          <span>/</span>
+          <span>Target-Detection Robot</span>
+        </div>
+        <span class="eyebrow">MEC 1910 Final Project &bull; Team of 3 &bull; May 2026</span>
+        <h1>Autonomous Target-Detection Robot</h1>
+        <p>Designed, built, programmed, and verified an autonomous 4WD mobile robot that scans an arena with 180&deg; ultrasonic radar sweeps, aligns proportionally toward the closest target box, impacts it with a custom 3D-printed dual-FSR bumper, and logs sequential hits on status LEDs.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Key Specs -->
+        <div class="spec-strip" style="margin-top:0;">
+          <div class="spec-box">
+            <div class="label">Hit Accuracy</div>
+            <div class="value" style="color:var(--success);">83.5% (Bumped / Found)</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">Detection Rate</div>
+            <div class="value" style="color:var(--accent);">77.5% (3.1 / 4 Avg)</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">4-Box Run Time</div>
+            <div class="value">1 min 10 sec</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">Stack</div>
+            <div class="value">MATLAB + Arduino + SolidWorks</div>
+          </div>
+        </div>
+
+        <!-- Quantitative Metrics Panel -->
+        <div class="card" style="margin-bottom:36px;">
+          <span class="eyebrow">Verified Test Bench Results</span>
+          <h2 style="margin:6px 0 18px; font-size:1.3rem;">Finalized Code Performance Metrics</h2>
+
+          <div class="metric-row">
+            <div class="metric-head">
+              <span>Hit Accuracy (Bumped / Found)</span>
+              <span class="mono" style="color:var(--success);">83.5% (2.6 / 4 Avg Hit)</span>
+            </div>
+            <div class="metric-track">
+              <div class="metric-fill success" style="width:83.5%;"></div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-head">
+              <span>Target Detection Accuracy</span>
+              <span class="mono" style="color:var(--accent);">77.5% (3.1 / 4 Avg Found)</span>
+            </div>
+            <div class="metric-track">
+              <div class="metric-fill" style="width:77.5%;"></div>
+            </div>
+          </div>
+
+          <div class="metric-row">
+            <div class="metric-head">
+              <span>Full 4-Box Sequence Completion</span>
+              <span class="mono">65.0%</span>
+            </div>
+            <div class="metric-track">
+              <div class="metric-fill" style="width:65%; background:#6366f1;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Gallery -->
+        <div style="margin-bottom:44px;">
+          <div class="section-head" style="margin-bottom:18px;">
+            <div>
+              <span class="eyebrow">Hardware, CAD, Flowchart &amp; Software</span>
+              <h2>Engineering Documentation Gallery</h2>
+              <p>Click any image or schematic to open a full-resolution view.</p>
+            </div>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/target-robot-arena.png"
+                  alt="Final Assembled Autonomous Target-Detection Robot in Arena"
+                  data-lightbox-src="assets/images/target-robot-arena.png"
+                  data-lightbox-caption="1. Final Assembled 4WD Target-Detection Robot in Arena with Dual-FSR Bumper &amp; Ultrasonic Servo"
+                  loading="lazy" />
+              </div>
+              <figcaption>1. Final Robot Build (Arena)</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/target-robot-topdown.png"
+                  alt="Top-Down View of Target-Detection Robot Wiring and RedBoard"
+                  data-lightbox-src="assets/images/target-robot-topdown.png"
+                  data-lightbox-caption="2. Top-Down Chassis Layout: 4xAA Pack, SparkFun RedBoard, Breadboard LED Array &amp; Bumper"
+                  loading="lazy" />
+              </div>
+              <figcaption>2. Top-Down Chassis &amp; Electronics</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/target-robot-ultrasonic-mount.png"
+                  alt="Close-Up of HC-SR04 Ultrasonic Sensor on 3D-Printed PA 12 Adapter"
+                  data-lightbox-src="assets/images/target-robot-ultrasonic-mount.png"
+                  data-lightbox-caption="3. Custom 3D-Printed PA 12 Adapter Coupling HC-SR04 Ultrasonic Sensor to TowerPro SG92R Micro Servo"
+                  loading="lazy" />
+              </div>
+              <figcaption>3. PA 12 Servo Mount &amp; HC-SR04</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-bumper-cad.png"
+                  alt="SolidWorks Bump Sensor Engineering Drawing"
+                  data-lightbox-src="assets/images/target-robot-bumper-cad.png"
+                  data-lightbox-caption="4. SolidWorks Engineering Drawing — 7.50 in x 1.00 in Dual-FSR Bump Sensor Apparatus (Scale 1:2, Drawn by Devon Reavey)"
+                  loading="lazy" />
+              </div>
+              <figcaption>4. Dual-FSR Bumper CAD Drawing</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-wiring.png"
+                  alt="Arduino Uno Complete System Wiring Diagram"
+                  data-lightbox-src="assets/images/target-robot-wiring.png"
+                  data-lightbox-caption="5. System Wiring Diagram — Arduino Uno, Dual Motor Driver, 4 Gearmotors, 2 FSRs, HC-SR04 &amp; 4 LEDs"
+                  loading="lazy" />
+              </div>
+              <figcaption>5. Arduino Wiring Schematic</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-flowchart.png"
+                  alt="Hand-Drawn Control Logic Flowchart"
+                  data-lightbox-src="assets/images/target-robot-flowchart.png"
+                  data-lightbox-caption="6. Engineering Control Flowchart — 4-Iteration Scan, Vector Selection, Steering, Impact &amp; LED State Logic"
+                  loading="lazy" />
+              </div>
+              <figcaption>6. Control Algorithm Flowchart</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-polar-plot.png"
+                  alt="MATLAB Ultrasonic Radar Scan 180-Degree Polar Plot"
+                  data-lightbox-src="assets/images/target-robot-polar-plot.png"
+                  data-lightbox-caption="7. MATLAB Ultrasonic Radar Scan — 180-Degree Polar Mapping Output Used to Locate Nearest Target Box"
+                  loading="lazy" />
+              </div>
+              <figcaption>7. 180&deg; Ultrasonic Polar Plot</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-matlab-main.png"
+                  alt="Main MATLAB Autonomous Control Script"
+                  data-lightbox-src="assets/images/target-robot-matlab-main.png"
+                  data-lightbox-caption="8. Main MATLAB Control Script — 180-Degree Scanning Loop, Proportional Steering &amp; 4-Box Sequence"
+                  loading="lazy" />
+              </div>
+              <figcaption>8. Main Control Script (MATLAB)</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media diagram">
+                <img src="assets/images/target-robot-matlab-bump.png"
+                  alt="MATLAB bumpSensor Function Code"
+                  data-lightbox-src="assets/images/target-robot-matlab-bump.png"
+                  data-lightbox-caption="9. MATLAB bumpSensor Function — Dual-FSR Voltage Thresholding (&gt;= 1.0 V) &amp; Sequential 4-LED Tracking"
+                  loading="lazy" />
+              </div>
+              <figcaption>9. FSR Bump Function (MATLAB)</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Engineering Process -->
+        <div style="margin-bottom:36px;">
+          <span class="eyebrow">Design &amp; Validation</span>
+          <h2 style="margin:6px 0 18px; font-size:1.5rem;">End-to-End Engineering Process</h2>
+
+          <div class="phase-list">
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 01</span>
+              <h3>Modular Subsystem Architecture</h3>
+              <p>Decomposed the autonomous mission into three isolated, bench-testable MATLAB functions—<code>radarScanRobot</code>, <code>driveRobot</code>, and <code>bumpSensor</code>—allowing independent validation of ultrasonic polar mapping, differential motor PWM control (pins D6/D11), and dual-FSR voltage thresholding before full integration.</p>
+            </div>
+
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 02</span>
+              <h3>Custom 3D-Printed Hardware Design</h3>
+              <p>Fabricated two custom printed assemblies from SolidWorks models: a <strong>PA 12 servo adapter</strong> (0.389&quot; &times; 0.383&quot; &times; 0.250&quot;, &plusmn;0.008 in/in tolerance) rigidly coupling the HC-SR04 sensor to the TowerPro SG92R horn, and a <strong>7.50&quot; &times; 1.00&quot; dual-FSR bumper</strong> with R0.75&quot; rounded ends and 1.70&quot; snap-fit mounting arms to concentrate impact force onto the analog force sensors (A0/A3, &ge; 1.0 V trigger).</p>
+            </div>
+
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 03</span>
+              <h3>Algorithm Optimization &amp; Debugging</h3>
+              <p>Replaced hardcoded steering branches with a continuous proportional turn-time control law, resolved an off-by-one <code>bumpCount</code> bug that turned off LEDs on target #4, fixed live MATLAB polar-plot refreshing, and widened the servo scan step from 2&deg; to 15&deg;—cutting total 4-box cycle time down to <strong>1:10</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Code Snippet & Root-Cause Analysis -->
+        <div class="card">
+          <span class="eyebrow">MATLAB Control Law</span>
+          <h2 style="margin:6px 0 14px; font-size:1.25rem;">Proportional Steering Control Loop</h2>
+          <pre class="code-block"><code>% Proportional Target Alignment &amp; Impact Sequence
+[closestDistance, targetPoint] = min(scanDistance);
+targetAngle = scanAngle(targetPoint);
+
+if targetAngle &lt; 85
+    turnTime = (90 - targetAngle) / 90 * 0.9;
+    driveRobot(ardObj, "rotateRight"); pause(turnTime); driveRobot(ardObj, "stop");
+elseif targetAngle &gt; 95
+    turnTime = (targetAngle - 90) / 90 * 0.9;
+    driveRobot(ardObj, "rotateLeft");  pause(turnTime); driveRobot(ardObj, "stop");
+end
+driveRobot(ardObj, "forward");</code></pre>
+          <p style="margin:14px 0 0; font-size:0.9rem; color:var(--text-secondary);">
+            <strong>Wireless C++ Port &amp; Root-Cause Analysis:</strong> We also ported the MATLAB architecture to standalone Arduino C++ for untethered testing. While ultrasonic scanning, servo sweeps, and status LEDs operated cleanly, drive trials revealed voltage/current sag from the 4&times;AA battery pack combined with rear-heavy weight distribution—providing valuable lessons in power budgeting and CG placement.
+          </p>
+        </div>
+
+        <div class="case-nav">
+          <a href="project-smartgoal.html" class="btn btn-outline">&larr; Previous: SmartGoal</a>
+          <a href="project-sloth-robot.html" class="btn btn-primary">Next: Upside-Down Sloth Robot &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Lachlan Ladd &bull; Mechanical Engineering Portfolio &bull; Milwaukee, WI</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        <a href="https://linkedin.com/in/lachlanladd5710" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

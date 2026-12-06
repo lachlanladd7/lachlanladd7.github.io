@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Lachlan Ladd</title>
+  <meta name="description" content="Mechanical engineering, robotics, CAD, and embedded controls projects by Lachlan Ladd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">LL</div>
+        <div>
+          <span class="brand-name">Lachlan Ladd</span>
+          <span class="brand-sub">MECH. ENGINEERING • MSOE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Resume (PDF)</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="demos.html">Video Demos</a>
+      <a href="experience.html">Experience &amp; Education</a>
+      <a href="skills.html">Skills &amp; Coursework</a>
+      <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Selected Engineering Work</span>
+        <h1>Projects &amp; Hardware Systems</h1>
+        <p>Filter by discipline below and open any project for its dedicated case study page—complete with CAD evolution, hardware teardown photos, wiring schematics, and verified test results.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:24px;">
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" data-filter="all" class="filter-btn active" aria-pressed="true">All (4)</button>
+            <button type="button" data-filter="industry" class="filter-btn" aria-pressed="false">Industry</button>
+            <button type="button" data-filter="robotics" class="filter-btn" aria-pressed="false">Robotics &amp; Controls</button>
+            <button type="button" data-filter="cad" class="filter-btn" aria-pressed="false">CAD &amp; Mechanisms</button>
+          </div>
+          <a href="demos.html" class="btn btn-outline btn-sm">Watch Video Demos &rarr;</a>
+        </div>
+
+        <div class="grid-2">
+          <!-- Project 1: SmartGoal -->
+          <a href="project-smartgoal.html" data-category="industry cad" class="project-card">
+            <div class="project-thumb">
+              <img src="assets/images/smartgoal-render.png" alt="SmartGoal Autonomous Electromechanical Mobility System" />
+              <span class="project-badge">CONFIDENTIAL • INTERNSHIP</span>
+              <span class="project-date">NOV 2026 – PRESENT</span>
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">SmartGoal • Mechanical Engineering Intern</span>
+              <h2 class="project-title">Autonomous Electromechanical Mobility &amp; Lift System</h2>
+              <p class="project-desc">Co-leading mechanical design for an autonomous, motorized mobility system transitioning from structural prototypes toward a production-ready unit. Integrating linear actuators, motors, and lift mechanisms in Onshape with failure-point and Factor of Safety validation.</p>
+              <div class="tag-row">
+                <span class="tag">Onshape CAD</span>
+                <span class="tag">Linear Actuators</span>
+                <span class="tag">Structural FoS</span>
+                <span class="tag">Design for Manufacturability</span>
+              </div>
+              <div class="card-link-foot">
+                <span>Inspect Engineering Process</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 2: Target Robot -->
+          <a href="project-target-robot.html" data-category="robotics cad" class="project-card">
+            <div class="project-thumb">
+              <img src="assets/images/target-robot-arena.png" alt="Autonomous Target-Detection Robot in Arena" />
+              <span class="project-badge">ROBOTICS • TEAM OF 3</span>
+              <span class="project-date">MEC 1910 • MAY 2026</span>
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">MATLAB + Arduino Uno + Custom 3D-Printed Hardware</span>
+              <h2 class="project-title">Autonomous Target-Detection Robot</h2>
+              <p class="project-desc">Engineered an autonomous 4WD mobile robot executing 180&deg; ultrasonic radar sweeps, calculating minimum-distance target vectors in MATLAB, steering proportionally into 4 target boxes with a custom 3D-printed dual-FSR bumper, and logging hits on LEDs.</p>
+
+              <div class="project-metrics-mini">
+                <div class="mini-stat">
+                  <strong>83.5%</strong>
+                  <span>Hit Accuracy</span>
+                </div>
+                <div class="mini-stat">
+                  <strong>77.5%</strong>
+                  <span>Detection Rate</span>
+                </div>
+                <div class="mini-stat">
+                  <strong>1:10</strong>
+                  <span>4-Box Run Time</span>
+                </div>
+              </div>
+
+              <div class="card-link-foot">
+                <span>View CAD, Wiring, Flowchart &amp; MATLAB</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 3: Sloth Robot -->
+          <a href="project-sloth-robot.html" data-category="cad robotics" class="project-card">
+            <div class="project-thumb">
+              <img src="assets/images/sloth-physical-build.png" alt="Upside-Down Sloth Walking Robot 3D-Printed Prototype" />
+              <span class="project-badge">MECHANISM DESIGN • TEAM OF 4</span>
+              <span class="project-date">SOLIDWORKS</span>
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">SolidWorks • Iterative Prototyping • Design Review</span>
+              <h2 class="project-title">Upside-Down Sloth Walking Robot</h2>
+              <p class="project-desc">Designed a bio-inspired mechanical linkage robot engineered to walk upside-down along an overhead wooden beam. Iterated SolidWorks assemblies and 3D-printed PLA prototypes to optimize leg kinematics, pin clearances, and load balance.</p>
+              <div class="tag-row">
+                <span class="tag">SolidWorks</span>
+                <span class="tag">Linkage Design</span>
+                <span class="tag">Part Tolerances</span>
+                <span class="tag">Exploded CAD</span>
+              </div>
+              <div class="card-link-foot">
+                <span>Inspect 5-Stage CAD Evolution</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 4: RC Vehicle -->
+          <a href="project-rc-vehicle.html" data-category="robotics" class="project-card">
+            <div class="project-thumb">
+              <img src="assets/images/rc-final-build.jpeg" alt="Autonomous Obstacle-Avoidance 1/16-Scale RC Vehicle" />
+              <span class="project-badge">INDIVIDUAL BUILD • CONTROLS</span>
+              <span class="project-date">1/16-SCALE RC</span>
+            </div>
+            <div class="project-body">
+              <span class="project-kicker">MATLAB • PWM Calibration • Sensor Fusion</span>
+              <h2 class="project-title">Autonomous Obstacle-Avoidance RC Vehicle</h2>
+              <p class="project-desc">Independently converted a 1/16-scale 4WD RC chassis into an autonomous vehicle integrating dual ultrasonic sensors, force sensors, status LEDs, ESC, and steering servo. Calibrated MATLAB PWM signals for reactive counter-steering and impact power cutoff.</p>
+              <div class="tag-row">
+                <span class="tag">MATLAB</span>
+                <span class="tag">PWM Calibration</span>
+                <span class="tag">ESC &amp; Servo</span>
+                <span class="tag">Safety Cutoff</span>
+              </div>
+              <div class="card-link-foot">
+                <span>Inspect Build Progression &amp; Controls</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Lachlan Ladd &bull; Mechanical Engineering Portfolio &bull; Milwaukee, WI</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        <a href="https://linkedin.com/in/lachlanladd5710" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

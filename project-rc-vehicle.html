@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous Obstacle-Avoidance RC Vehicle | Lachlan Ladd</title>
+  <meta name="description" content="Individual engineering project converting a 1/16-scale RC chassis into an autonomous obstacle-avoidance vehicle using MATLAB PWM control." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">LL</div>
+        <div>
+          <span class="brand-name">Lachlan Ladd</span>
+          <span class="brand-sub">MECH. ENGINEERING • MSOE</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">Resume (PDF)</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="demos.html">Video Demos</a>
+      <a href="experience.html">Experience &amp; Education</a>
+      <a href="skills.html">Skills &amp; Coursework</a>
+      <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="main-content">
+    <section class="page-header">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="projects.html">Projects</a>
+          <span>/</span>
+          <span>Autonomous RC Vehicle</span>
+        </div>
+        <span class="eyebrow">Individual Engineering Project &bull; MATLAB &amp; Embedded Controls</span>
+        <h1>Autonomous Obstacle-Avoidance RC Vehicle</h1>
+        <p>Independently reverse-engineered and converted a 1/16-scale 4WD hobby RC vehicle into a self-navigating obstacle-avoidance platform, unifying dual ultrasonic sensing, impact force detection, ESC throttle control, and steering servo actuation under a MATLAB control architecture.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="spec-strip" style="margin-top:0;">
+          <div class="spec-box">
+            <div class="label">Platform</div>
+            <div class="value">1/16-Scale 4WD RC</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">Perception</div>
+            <div class="value">Dual HC-SR04 Ultrasonic</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">Actuation</div>
+            <div class="value">PWM ESC + Steering Servo</div>
+          </div>
+          <div class="spec-box">
+            <div class="label">Safety</div>
+            <div class="value" style="color:var(--success);">FSR Power Cutoff</div>
+          </div>
+        </div>
+
+        <!-- 4-Stage Build Progression -->
+        <div style="margin-bottom:44px;">
+          <div class="section-head" style="margin-bottom:18px;">
+            <div>
+              <span class="eyebrow">Teardown to Autonomous Integration</span>
+              <h2>Build Progression Gallery</h2>
+              <p>Click any photo to zoom in and inspect wiring, mechanical teardown, and electronics packaging.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/rc-stock-layout.jpeg"
+                  alt="Stage 1 Stock 1/16-Scale RC Vehicle Electronics"
+                  data-lightbox-src="assets/images/rc-stock-layout.jpeg"
+                  data-lightbox-caption="Stage 1 — Stock 1/16-Scale 4WD RC Layout &amp; Original Electronics Inspection"
+                  loading="lazy" />
+              </div>
+              <figcaption>1. Stock RC Layout Inspection</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/rc-teardown.jpeg"
+                  alt="Stage 2 Full RC Chassis Teardown"
+                  data-lightbox-src="assets/images/rc-teardown.jpeg"
+                  data-lightbox-caption="Stage 2 — Full Chassis Teardown: Driveshaft, Brushed Motor w/ Heatsink, Steering Servo &amp; ESC"
+                  loading="lazy" />
+              </div>
+              <figcaption>2. Drivetrain &amp; ESC Teardown</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/rc-mid-build.jpeg"
+                  alt="Stage 3 Mid-Build Wiring and QuicRun ESC Integration"
+                  data-lightbox-src="assets/images/rc-mid-build.jpeg"
+                  data-lightbox-caption="Stage 3 — Mid-Build Drivetrain Reassembly, Power Routing &amp; Lower-Deck QuicRun ESC Integration"
+                  loading="lazy" />
+              </div>
+              <figcaption>3. Power &amp; Chassis Integration</figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+              <div class="gallery-media photo">
+                <img src="assets/images/rc-final-build.jpeg"
+                  alt="Stage 4 Final Autonomous RC Vehicle Build"
+                  data-lightbox-src="assets/images/rc-final-build.jpeg"
+                  data-lightbox-caption="Stage 4 — Final Autonomous Build: SparkFun RedBoard, Breadboard LED Array, LiPo Pack, Dual Ultrasonic &amp; FSR Bumper"
+                  loading="lazy" />
+              </div>
+              <figcaption>4. Final Autonomous Build</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Engineering Breakdown -->
+        <div>
+          <span class="eyebrow">Systems &amp; Controls</span>
+          <h2 style="margin:6px 0 18px; font-size:1.5rem;">Systems Integration &amp; Controls Process</h2>
+
+          <div class="phase-list">
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 01</span>
+              <h3>Chassis Teardown &amp; Electrical Mapping</h3>
+              <p>Disassembled the stock 1/16-scale 4WD drivetrain to isolate the steering servo, brushed motor with aluminum heatsink, LiPo battery bay, and Electronic Speed Controller (ESC), replacing the stock radio receiver with a SparkFun RedBoard microcontroller mounted on an upper electronics deck.</p>
+            </div>
+
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 02</span>
+              <h3>Dual-Sensor &amp; Bumper Integration</h3>
+              <p>Mounted two front-angled HC-SR04 ultrasonic sensors to give simultaneous left and right obstacle visibility without servo-sweep delay, paired with a custom 3D-printed front bumper housing force-sensitive resistors (FSRs) and breadboard status LEDs for real-time state debugging.</p>
+            </div>
+
+            <div class="phase-item">
+              <span class="eyebrow" style="font-size:0.7rem;">Phase 03</span>
+              <h3>MATLAB PWM Calibration &amp; Safety Cutoff</h3>
+              <p>Experimentally characterized ESC deadband, forward/reverse throttle duty cycles, and steering servo endpoints in MATLAB to achieve controlled low-speed navigation. Implemented reactive counter-steering based on differential ultrasonic readings plus an instant FSR impact-triggered power cutoff to protect the hardware.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-nav">
+          <a href="project-sloth-robot.html" class="btn btn-outline">&larr; Previous: Upside-Down Sloth Robot</a>
+          <a href="demos.html" class="btn btn-primary">Watch Video Demos &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Lachlan Ladd &bull; Mechanical Engineering Portfolio &bull; Milwaukee, WI</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="demos.html">Video Demos</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="assets/Lachlan_Ladd_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        <a href="https://linkedin.com/in/lachlanladd5710" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
